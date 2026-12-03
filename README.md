@@ -19,7 +19,7 @@ riquezas naturais, históricas e culturais do estado.
 - Apresentação da gastronomia regional.
 - Conteúdo sobre cultura e tradições piauienses.
 
-## 💻 Tecnologias utilizadas
+##  Tecnologias utilizadas
 
 - React JS
 - JavaScript
@@ -27,7 +27,7 @@ riquezas naturais, históricas e culturais do estado.
 - CSS
 - Vite
 
-## ▶️ Como executar o projeto
+##  Como executar o projeto
 
 1. Clone este repositório.
 2. Abra a pasta do projeto no VS Code.
