@@ -6,12 +6,12 @@ O Explore Piauí é um projeto desenvolvido com React JS
 que apresenta destinos turísticos, manifestações culturais
 e a gastronomia tradicional do estado do Piauí.
 
-## 🎯 Objetivo
+##  Objetivo
 
 Valorizar o turismo piauiense e apresentar algumas das
 riquezas naturais, históricas e culturais do estado.
 
-## ✨ Funcionalidades
+##  Funcionalidades
 
 - Apresentação de destinos turísticos do Piauí.
 - Informações sobre pontos turísticos.
@@ -35,11 +35,11 @@ riquezas naturais, históricas e culturais do estado.
 4. Execute `npm run dev`.
 5. Acesse o endereço local indicado pelo terminal.
 
-## 👩‍💻 Desenvolvedora
+##  Desenvolvedora
 
 Elany Chaves
 
-## 📍 Projeto acadêmico
+##  Projeto acadêmico
 
 Atividade Prática 01 — Desenvolvimento Web
 Colégio Técnico de Bom Jesus
