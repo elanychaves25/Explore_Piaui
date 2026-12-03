@@ -1,0 +1,437 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+/* CONFIGURAÇÃO GERAL */
+:root {
+  --verde: #173f35;
+  --verde-claro: #285b49;
+  --terracota: #bd704c;
+  --dourado: #d6a75c;
+  --areia: #f5efe2;
+  --texto: #34453c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', sans-serif;
+  background: #fbfaf6;
+  color: var(--texto);
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* CABEÇALHO */
+.navbar {
+  background: var(--verde) !important;
+  padding: 14px 5%;
+  box-shadow: 0 3px 15px rgba(0,0,0,.12);
+}
+
+.navbar-brand {
+  color: #fff2d9 !important;
+  font-family: 'Playfair Display', serif;
+  font-size: 27px !important;
+  font-weight: 800;
+}
+
+.navbar .nav-link {
+  color: #f5efe2 !important;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0 5px;
+  transition: .2s;
+}
+
+.navbar .nav-link:hover {
+  color: var(--dourado) !important;
+}
+
+/* CAPA */
+.capa {
+  min-height: 390px;
+  display: flex;
+  align-items: center;
+  padding: 65px 8%;
+  background-color: #e9eee8;
+  background-size: cover;
+  background-position: center;
+  border-radius: 0 0 24px 24px;
+}
+
+.capa-conteudo {
+  max-width: 680px;
+}
+
+.capa-conteudo span {
+  color: var(--terracota);
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.capa h1 {
+  color: var(--verde) !important;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 5vw, 62px);
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 15px 0;
+}
+
+.capa p {
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 570px;
+}
+
+/* BOTÕES */
+.btn-explorar,
+.btn-conhecer,
+.btn-mapa {
+  display: inline-block;
+  background: var(--terracota);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 11px 22px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: .25s;
+  cursor: pointer;
+}
+
+.btn-explorar:hover,
+.btn-conhecer:hover,
+.btn-mapa:hover {
+  background: var(--verde);
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* SEÇÕES */
+.secao-destinos,
+.secao-gastronomia,
+.secao-cultura,
+.secao-litoral {
+  padding: 65px 6%;
+}
+
+.secao-gastronomia {
+  background: var(--areia);
+}
+
+.secao-cultura {
+  background: #edf4ed;
+}
+
+.secao-litoral {
+  background: #eaf3f4;
+}
+
+.titulo-secao {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.titulo-secao span {
+  color: var(--terracota);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.titulo-secao h2 {
+  color: var(--verde);
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+.titulo-secao p {
+  max-width: 650px;
+  margin: 10px auto 0;
+  line-height: 1.7;
+}
+
+/* FILTROS */
+.filtros-destinos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.filtro {
+  background: white;
+  color: var(--verde);
+  border: 1px solid #d8d2c5;
+  border-radius: 30px;
+  padding: 10px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.filtro:hover,
+.filtro.ativo {
+  background: var(--verde);
+  border-color: var(--verde);
+  color: white;
+}
+
+/* CARTÕES EM TRÊS COLUNAS */
+.grade-destinos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+.cartao-destino {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  background: white;
+  border: 1px solid #eee8dc;
+  border-radius: 14px;
+  box-shadow: 0 5px 18px rgba(30,55,42,.07);
+  transition: .25s;
+}
+
+.cartao-destino:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(30,55,42,.13);
+}
+
+/* IMAGENS PEQUENAS E PROPORCIONAIS */
+.imagem-cartao {
+  width: 100%;
+  height: 165px;
+  overflow: hidden;
+  background: #e9eee8;
+}
+
+.imagem-cartao img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .3s;
+}
+
+.cartao-destino:hover .imagem-cartao img {
+  transform: scale(1.04);
+}
+
+.imagem-indisponivel {
+  width: 100%;
+  height: 100%;
+  min-height: 145px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  text-align: center;
+  color: #52675c;
+  background: #e9eee8;
+  font-size: 13px;
+}
+
+/* CONTEÚDO DOS CARTÕES */
+.conteudo-cartao {
+  padding: 19px;
+}
+
+.conteudo-cartao small {
+  color: var(--terracota);
+  font-weight: 700;
+}
+
+.conteudo-cartao h3 {
+  color: var(--verde);
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 8px 0;
+}
+
+.conteudo-cartao p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.conteudo-cartao .local-destino {
+  color: #777;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.conteudo-cartao .btn-conhecer {
+  margin-top: 5px;
+  font-size: 13px;
+  padding: 9px 18px;
+}
+
+/* GASTRONOMIA: QUATRO CARTÕES */
+.secao-gastronomia .grade-destinos {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.secao-gastronomia .imagem-cartao {
+  height: 145px;
+}
+
+/* DETALHES DOS DESTINOS */
+.detalhes-destino {
+  width: 100%;
+  padding-bottom: 50px;
+}
+
+.detalhes-capa {
+  width: 100%;
+  height: 260px;
+  overflow: hidden;
+  position: relative;
+  background: var(--verde);
+}
+
+.detalhes-capa img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.detalhes-conteudo {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.detalhes-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.bloco-detalhes,
+.painel-informacoes {
+  background: white;
+  border: 1px solid #eee8dc;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 4px 15px rgba(30,55,42,.06);
+}
+
+.bloco-detalhes h2,
+.painel-informacoes h3 {
+  color: var(--verde);
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 15px;
+}
+
+.bloco-detalhes p,
+.painel-informacoes p {
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.galeria-destino {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.galeria-destino img {
+  width: 100%;
+  height: 145px;
+  object-fit: cover;
+  border-radius: 9px;
+}
+
+/* RODAPÉ */
+footer {
+  background: var(--verde);
+  color: #f5efe2;
+  padding: 35px 6%;
+  text-align: center;
+}
+
+footer p {
+  margin: 5px 0;
+}
+
+/* TABLETS */
+@media (max-width: 900px) {
+  .grade-destinos,
+  .secao-gastronomia .grade-destinos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .detalhes-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* CELULARES */
+@media (max-width: 550px) {
+  .navbar-brand {
+    font-size: 22px !important;
+  }
+
+  .capa {
+    min-height: 340px;
+    padding: 45px 7%;
+  }
+
+  .capa h1 {
+    font-size: 38px;
+  }
+
+  .secao-destinos,
+  .secao-gastronomia,
+  .secao-cultura,
+  .secao-litoral {
+    padding: 45px 5%;
+  }
+
+  .titulo-secao h2 {
+    font-size: 29px;
+  }
+
+  .grade-destinos,
+  .secao-gastronomia .grade-destinos {
+    grid-template-columns: 1fr;
+  }
+
+  .imagem-cartao,
+  .secao-gastronomia .imagem-cartao {
+    height: 190px;
+  }
+
+  .detalhes-capa {
+    height: 200px;
+  }
+
+  .galeria-destino {
+    grid-template-columns: 1fr;
+  }
+}
