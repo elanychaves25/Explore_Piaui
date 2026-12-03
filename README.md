@@ -1,16 +1,45 @@
-# React + Vite
+# 🌵 Explore Piauí
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Descubra as belezas, a cultura e os sabores do Piauí!
 
-Currently, two official plugins are available:
+O Explore Piauí é um projeto desenvolvido com React JS
+que apresenta destinos turísticos, manifestações culturais
+e a gastronomia tradicional do estado do Piauí.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🎯 Objetivo
 
-## React Compiler
+Valorizar o turismo piauiense e apresentar algumas das
+riquezas naturais, históricas e culturais do estado.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Funcionalidades
 
-## Expanding the ESLint configuration
+- Apresentação de destinos turísticos do Piauí.
+- Informações sobre pontos turísticos.
+- Galeria de imagens dos destinos.
+- Apresentação da gastronomia regional.
+- Conteúdo sobre cultura e tradições piauienses.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 💻 Tecnologias utilizadas
+
+- React JS
+- JavaScript
+- HTML
+- CSS
+- Vite
+
+## ▶️ Como executar o projeto
+
+1. Clone este repositório.
+2. Abra a pasta do projeto no VS Code.
+3. Execute `npm install` no terminal.
+4. Execute `npm run dev`.
+5. Acesse o endereço local indicado pelo terminal.
+
+## 👩‍💻 Desenvolvedora
+
+Elany Chaves
+
+## 📍 Projeto acadêmico
+
+Atividade Prática 01 — Desenvolvimento Web
+Colégio Técnico de Bom Jesus
